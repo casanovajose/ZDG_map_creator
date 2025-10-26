@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASCII Map Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="mapContainer"></div>
+
+  <script src="main.js"></script>
+  <script>
+    // Demo: initialize the map generator on page load and enable auto-resize
+    const container = document.getElementById('mapContainer');
+    AsciiMapGenerator.drawMap(container, {color: "#ff0000"});
+    AsciiMapGenerator.enableAutoResize(container, {color: "#ff0000"});
+  </script>
+</body>
+</html>
